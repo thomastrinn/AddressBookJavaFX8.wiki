@@ -30,3 +30,4 @@ But unfortunately with that I could not create a self executable jar. So I used 
 and I configured the maven build process to copy the dependencies in a lib folder.
 
 [For more information see Weld documentation - Java SE](http://docs.jboss.org/weld/reference/latest-master/en-US/html/environments.html#weld-se)
+
