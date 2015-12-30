@@ -1,0 +1,32 @@
+# Welcome to the AddressBookJavaFX8 wiki!
+
+## Using [CDI](http://cdi-spec.org/) in a Java SE application
+
+[Weld](http://weld.cdi-spec.org/) allows to use CDI in Java SE applications. All we need to do (according to the documentation) is to include the weld-se jar as a dependency in our project:
+
+```xml
+<dependency>
+    <groupId>org.jboss.weld.se</groupId>
+    <artifactId>weld-se</artifactId>
+    <version>${weld.version}</version>
+</dependency>
+```
+
+But unfortunately with that I could not create a self executable jar. So I used the following dependencies:
+
+```xml
+<dependency>
+    <groupId>org.jboss.weld.se</groupId>
+    <artifactId>weld-se-core</artifactId>
+    <version>${weld.version}</version>
+</dependency>
+<dependency>
+    <groupId>org.jboss.weld</groupId>
+    <artifactId>weld-core-impl</artifactId>
+    <version>${weld.version}</version>
+</dependency>
+```
+
+and I configured the maven build process to copy the dependencies in a lib folder.
+
+[For more information see Weld documentation - Java SE](http://docs.jboss.org/weld/reference/latest-master/en-US/html/environments.html#weld-se)
