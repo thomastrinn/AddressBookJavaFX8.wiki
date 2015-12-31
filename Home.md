@@ -33,3 +33,7 @@ and I configured the maven build process to copy the dependencies in a lib folde
 
 To enable injection in FXML controllers, we need to configure JavaFX so that controller objects are created by CDI. To do that we have to provide a Producer class whose responsibility will be to create FXMLLoader instances that are able to load FXML GUIs and instantiate controllers using CDI.
 [see FXMLLoaderProducer class](https://github.com/thomastrinn/AddressBookJavaFX8/blob/master/src/main/java/com/thomas/addressbook/FXMLLoaderProducer.java)
+
+# Creating the Address Book GUI
+
+The GUI of the application is based on the [JavaFX: Mastering FXML - 3 Creating an Address Book with FXML](https://docs.oracle.com/javase/8/javafx/fxml-tutorial/fxml_tutorial_intermediate.htm) tutorial.
