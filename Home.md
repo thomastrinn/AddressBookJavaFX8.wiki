@@ -42,4 +42,4 @@ The GUI of the application is based on the [JavaFX: Mastering FXML - 3 Creating 
 
 To enable injection of the EntityManager I created a Producer class. The Producer class produces one EntityManager for each thread ([EntityManagerProducer](https://github.com/thomastrinn/AddressBookJavaFX8/blob/master/src/main/java/com/thomas/addressbook/transaction/EntityManagerProducer.java)).
 
-To have declarative control of transactions I created a [@Transactional](https://github.com/thomastrinn/AddressBookJavaFX8/blob/master/src/main/java/com/thomas/addressbook/transaction/Transactional.java) annotation.
+To hide transaction management I created the [@Transactional](https://github.com/thomastrinn/AddressBookJavaFX8/blob/master/src/main/java/com/thomas/addressbook/transaction/Transactional.java) annotation. By using that annotation it will create a new transaction if there isn't an active one, otherwise it will continue the execution in the active one.
