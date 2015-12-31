@@ -1,8 +1,6 @@
-# Welcome to the AddressBookJavaFX8 wiki!
+# Using [CDI](http://cdi-spec.org/) in a Java SE application
 
-## Using [CDI](http://cdi-spec.org/) in a Java SE application
-
-[Weld](http://weld.cdi-spec.org/) allows to use CDI in Java SE applications. All we need to do (according to the documentation) is to include the weld-se jar as a dependency in our project:
+[Weld](http://weld.cdi-spec.org/) allows us to use CDI in Java SE applications. All we need to do (according to the documentation) is to include the weld-se jar as a dependency in our project:
 
 ```xml
 <dependency>
@@ -31,3 +29,7 @@ and I configured the maven build process to copy the dependencies in a lib folde
 
 [For more information see Weld documentation - Java SE](http://docs.jboss.org/weld/reference/latest-master/en-US/html/environments.html#weld-se)
 
+# JavaFX & CDI - FXMLLoaderProducer
+
+To enable injection in FXML controllers, we need to configure JavaFX so that controller objects are created by CDI. To do that we have to provide a Producer class whose responsibility will be to create FXMLLoader instances that are able to load FXML GUIs and instantiate controllers using CDI.
+[see FXMLLoaderProducer class](https://github.com/thomastrinn/AddressBookJavaFX8/blob/master/src/main/java/com/thomas/addressbook/FXMLLoaderProducer.java)
