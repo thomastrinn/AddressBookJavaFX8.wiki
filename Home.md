@@ -1,6 +1,6 @@
 # Using [CDI](http://cdi-spec.org/) in a Java SE application
 
-[Weld](http://weld.cdi-spec.org/) allows us to use CDI in Java SE applications. All we need to do is to add the fallowing two dependencies:
+[Weld](http://weld.cdi-spec.org/) allows us to use CDI in Java SE applications. All we have to do is to add the fallowing two dependencies to our maven project:
 
 ```xml
 <dependency>
