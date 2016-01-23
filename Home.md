@@ -5,12 +5,7 @@
 ```xml
 <dependency>
     <groupId>org.jboss.weld.se</groupId>
-    <artifactId>weld-se-core</artifactId>
-    <version>${weld.version}</version>
-</dependency>
-<dependency>
-    <groupId>org.jboss.weld</groupId>
-    <artifactId>weld-core-impl</artifactId>
+    <artifactId>weld-se</artifactId>
     <version>${weld.version}</version>
 </dependency>
 ```
